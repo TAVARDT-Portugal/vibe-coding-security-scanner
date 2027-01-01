@@ -206,4 +206,4 @@ Arquitetura defensiva em conformidade com o Regulamento Geral sobre a Proteção
 
 ***
 
-© 2026 TAVARDT. Todos os direitos reservados.
+© 2027 TAVARDT. Todos os direitos reservados.
